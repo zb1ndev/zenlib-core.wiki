@@ -37,7 +37,7 @@ Link against the compiled library when building your project.
 
 ## Documentation
 
-- [API Reference]()
+- [API Reference](https://github.com/zb1ndev/zenlib-core/wiki/API-Reference)
 
 ## License
 
