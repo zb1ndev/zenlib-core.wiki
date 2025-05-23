@@ -41,4 +41,4 @@ Link against the compiled library when building your project.
 
 ## License
 
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+This project is licensed under the MIT License. See [LICENSE](https://github.com/zb1ndev/zenlib-core/blob/main/LICENSE.md) for details.
