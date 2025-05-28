@@ -121,7 +121,7 @@ Global context for the application:
 
 ## Callbacks
 
-All callbacks are function pointers in `ZEN_EventHandler` or `ZEN_Window`:
+All callbacks are function pointers in `__zencore_context__`, `ZEN_EventHandler` or `ZEN_Window`:
 - `void (*on_key_up_callback)(void* data)`
 - `void (*on_key_down_callback)(void* data)`
 - `void (*on_mouse_move_callback)(void* data)`
