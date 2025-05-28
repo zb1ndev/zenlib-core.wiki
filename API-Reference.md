@@ -131,8 +131,11 @@ All callbacks are function pointers in `ZEN_EventHandler` or `ZEN_Window`:
 - `bool (*close_callback)(void* data)`
 - `void (*custom_toolbar)(void* data, size_t width, size_t height)` (in `ZEN_WindowStyle`)
 - `void (*win_proc_extension)(void* window, HWND hwnd, UINT uMsg, WPARAM wParam, LPARAM lParam)` (Windows only)
-- `int (*create_graphics_pipline)(ZEN_Window* window)` (Vulkan pipeline creation)
-- `void (*destroy_graphics_pipline)(ZEN_Window* window)` (Vulkan pipeline destruction)
+- `int (*create_command_pool)(ZEN_Window* window)`
+- `int (*create_frame_buffer)(ZEN_Window* window)`
+- `int (*create_render_pass)(ZEN_Window* window)`
+- `int (*create_graphics_pipline)(ZEN_Window* window)`
+- `void (*destroy_vk_pipeline)(ZEN_Window* window)`
 
 ---
 
